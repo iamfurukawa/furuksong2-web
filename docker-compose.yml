@@ -8,7 +8,7 @@ services:
     restart: unless-stopped
     labels:
       traefik.enable: "true"
-      traefik.http.routers.furuksong2-web.rule: Host(`furuksong.13997906387.xyz`)
+      traefik.http.routers.furuksong2-web.rule: Host(`furuksong.iamfurukawa.app`)
       traefik.http.routers.furuksong2-web.entrypoints: web
       traefik.http.services.furuksong2-web.loadbalancer.server.port: "80"
       traefik.docker.network: furuksong-network
